@@ -1,0 +1,32 @@
+2025-12-05 11:13:17 | INFO | MANIKIN Logger initialized. Log file: Manikin/outputs/test_logs\test_pipeline_20251205_111317.txt
+2025-12-05 11:13:17 | INFO | Stage 1: Neural Network
+2025-12-05 11:13:17 | DEBUG | [FWD] NeuralNet | global_orient: shape=[4, 6], range=[-1.7733, 1.9574], mean=0.0823, std=1.0403 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] NeuralNet | torso_angles: shape=[4, 24], range=[-2.3881, 1.7351], mean=-0.1606, std=0.9111 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] NeuralNet | foot_poses: shape=[4, 12], range=[-1.4962, 2.4010], mean=0.0973, std=1.0214 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] NeuralNet | arm_swivel: shape=[4, 4], range=[-2.3695, 2.0748], mean=0.0762, std=1.2273 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] NeuralNet | leg_swivel: shape=[4, 4], range=[-1.4890, 2.8855], mean=0.6388, std=1.0449 [✓]
+2025-12-05 11:13:17 | INFO | Stage 2: Torso FK
+2025-12-05 11:13:17 | DEBUG | [FWD] TorsoFK | left_shoulder: shape=[4, 3], range=[-1.5030, 0.8999], mean=-0.0606, std=0.7146 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] TorsoFK | right_shoulder: shape=[4, 3], range=[-3.6289, 0.5471], mean=-0.3553, std=1.1189 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] TorsoFK | left_hip: shape=[4, 3], range=[-1.5327, 1.1901], mean=-0.2371, std=1.0050 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] TorsoFK | right_hip: shape=[4, 3], range=[-2.4927, 1.5002], mean=-0.5556, std=1.1522 [✓]
+2025-12-05 11:13:17 | INFO | Stage 3: Analytic Arm Solver
+2025-12-05 11:13:17 | DEBUG | [FWD] ArmSolver | left_elbow_pos: shape=[4, 3], range=[-1.8618, 1.8752], mean=0.1959, std=1.0414 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] ArmSolver | right_elbow_pos: shape=[4, 3], range=[-1.4237, 1.9397], mean=-0.0902, std=1.1838 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] ArmSolver | left_shoulder_rot: shape=[4, 6], range=[-1.4472, 2.0680], mean=0.2750, std=0.9515 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] ArmSolver | right_shoulder_rot: shape=[4, 6], range=[-1.0042, 1.1657], mean=0.2810, std=0.7122 [✓]
+2025-12-05 11:13:17 | INFO | Stage 4: Analytic Leg Solver
+2025-12-05 11:13:17 | DEBUG | [FWD] LegSolver | left_knee_pos: shape=[4, 3], range=[-0.9624, 2.2434], mean=0.1336, std=1.0321 [✓]
+2025-12-05 11:13:17 | DEBUG | [FWD] LegSolver | right_knee_pos: shape=[4, 3], range=[-1.0977, 2.0291], mean=0.4190, std=0.8158 [✓]
+2025-12-05 11:13:17 | INFO | Stage 5: Full Body Assembly
+2025-12-05 11:13:17 | DEBUG | [FWD] Assembly | full_pose_6d: shape=[4, 22, 6], range=[-2.7055, 3.6135], mean=0.0675, std=1.0464 [✓]
+2025-12-05 11:13:17 | INFO | [LOSS] step=500, epoch=5, lr=5.00e-05 | total=0.8765 | L_ori=0.0543 | L_rot=0.4321 | L_foot=0.1234 | L_FK_torso=0.1567 | L_swivel=0.0654 | L_m=0.0446
+2025-12-05 11:13:17 | INFO | 
+======================================================================
+2025-12-05 11:13:17 | INFO | STEP 500 SUMMARY
+2025-12-05 11:13:17 | INFO | ======================================================================
+2025-12-05 11:13:17 | INFO | 
+[Forward Stats] (16 tensors)
+2025-12-05 11:13:17 | INFO |   NaN: 0, Inf: 0
+2025-12-05 11:13:17 | INFO | ======================================================================
+

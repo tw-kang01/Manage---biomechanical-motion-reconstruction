@@ -1,0 +1,31 @@
+2025-12-05 11:53:32 | INFO | MANIKIN Logger initialized. Log file: Manikin/results\logs\train_20251205_115332.txt
+2025-12-05 11:53:32 | INFO | ================================================================================
+2025-12-05 11:53:32 | INFO | MANIKIN Training - Neural-Analytic Hybrid Full Body Pose Estimation
+2025-12-05 11:53:32 | INFO | ================================================================================
+2025-12-05 11:53:32 | INFO | Config: Manikin/configs/manikin_config.json
+2025-12-05 11:53:32 | INFO | Output: Manikin/results
+2025-12-05 11:53:32 | INFO | Using CPU
+2025-12-05 11:53:32 | INFO | 
+--- Creating DataLoaders ---
+2025-12-05 11:53:32 | INFO | Train: 1583 samples, 197 batches
+2025-12-05 11:53:32 | INFO | Test: 1583 samples
+2025-12-05 11:53:32 | INFO | 
+--- Loading Body Model ---
+2025-12-05 11:53:32 | INFO | Body model loaded
+2025-12-05 11:53:32 | INFO | 
+--- Creating Model ---
+2025-12-05 11:53:32 | INFO | Bone lengths computed: {'left_humerus': 0.2568380832672119, 'left_radius': 0.2661147117614746, 'right_humerus': 0.26239389181137085, 'right_radius': 0.26926150918006897, 'left_femur': 0.3889874517917633, 'left_tibia': 0.4287673234939575, 'right_femur': 0.38614892959594727, 'right_tibia': 0.4218955934047699}
+2025-12-05 11:53:32 | INFO | Parameters: 4.30M
+2025-12-05 11:53:32 | INFO | 
+--- Registering Gradient Hooks ---
+2025-12-05 11:53:32 | INFO | Registered 0 gradient hooks
+2025-12-05 11:53:35 | INFO | 
+================================================================================
+2025-12-05 11:53:35 | INFO | Starting Training
+2025-12-05 11:53:35 | INFO | ================================================================================
+2025-12-05 11:53:54 | DEBUG | [FWD] Input | sparse_input: shape=[8, 40, 54], range=[-0.9994, 1.7376], mean=0.2402, std=0.5113 [✓]
+2025-12-05 11:53:54 | DEBUG | [FWD] NeuralNet | global_orient: shape=[8, 6], range=[-0.4188, 0.1829], mean=-0.1289, std=0.1630 [✓]
+2025-12-05 11:53:54 | DEBUG | [FWD] NeuralNet | torso_angles: shape=[8, 24], range=[-0.5822, 0.5975], mean=-0.0085, std=0.2159 [✓]
+2025-12-05 11:53:54 | DEBUG | [FWD] NeuralNet | foot_poses: shape=[8, 12], range=[-0.6625, 0.3417], mean=-0.0057, std=0.2079 [✓]
+2025-12-05 11:53:54 | DEBUG | [FWD] NeuralNet | arm_swivel: shape=[8, 4], range=[-1.0000, 0.9989], mean=-0.1993, std=0.6893 [✓]
+2025-12-05 11:53:54 | DEBUG | [FWD] NeuralNet | leg_swivel: shape=[8, 4], range=[-0.9999, 0.9954], mean=-0.3335, std=0.6335 [✓]

@@ -1,0 +1,14 @@
+2025-12-05 13:59:10 | INFO | MANIKIN Logger initialized. Log file: Manikin/outputs\logs\train_20251205_135910.txt
+2025-12-05 13:59:10 | INFO | ================================================================================
+2025-12-05 13:59:10 | INFO | MANIKIN Training - Neural-Analytic Hybrid Full Body Pose Estimation
+2025-12-05 13:59:10 | INFO | ================================================================================
+2025-12-05 13:59:10 | INFO | Config: Manikin/configs/manikin_config.json
+2025-12-05 13:59:10 | INFO | Output: Manikin/outputs
+2025-12-05 13:59:10 | INFO | Device: NVIDIA GeForce RTX 4060 Laptop GPU
+2025-12-05 13:59:10 | INFO | CUDA Memory: 8.6 GB
+2025-12-05 13:59:10 | INFO | 
+--- Creating DataLoaders ---
+2025-12-05 13:59:10 | INFO | Train: 8 samples, 1 batches
+2025-12-05 13:59:10 | INFO | Test: 1 samples
+2025-12-05 13:59:10 | INFO | 
+--- Loading Body Model ---
